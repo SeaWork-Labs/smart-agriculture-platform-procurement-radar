@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "智慧农业平台招投标商机雷达"
+display_name_en: "Smart Agriculture Platform Procurement Radar"
+short_description: "查询智慧农业、农业物联网、农业大数据及生产管理平台商机"
+description: "查询智慧农业平台建设运维线索，按农业业务场景和平台交付证据区分平台建设、待核验综合项目、配套服务与孤立设备、纯硬件、普通农村治理及泛软件噪声；默认全国近30天第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $smart-agriculture-platform-procurement-radar 查询智慧农业平台商机，并保留业务场景、功能模块、数据来源、设备接入、部署安全、金额及验收范围的核验状态。"
+examples_zh:
+  - "查全国近30天智慧农业平台项目，先看第1页。"
+  - "查江苏农业物联网、农情监测和数字农场平台建设商机。"
+  - "分析近6个月智慧农业平台中标线索，说明模块、数据来源和金额口径。"
+examples_en:
+  - "Find nationwide smart agriculture platform opportunities from the past 30 days, starting with page one."
+  - "Find agricultural IoT, crop monitoring and digital farm platform projects in Jiangsu."
+  - "Analyze six months of smart agriculture platform awards and state modules, data sources and amount bases."
+interface:
+  display_name: "智慧农业平台招投标商机雷达"
+  short_description: "查询智慧农业、农业物联网、农业大数据及生产管理平台商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $smart-agriculture-platform-procurement-radar 查询智慧农业平台商机。"
